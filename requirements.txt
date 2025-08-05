@@ -1,0 +1,3 @@
+requests>=2.28.0
+# Para GitHub Projects v2 (GraphQL)
+# Todas as funcionalidades usam apenas requests - sem dependências extras

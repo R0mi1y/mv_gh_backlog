@@ -1,0 +1,7 @@
+*.env
+meu_projeto_exports/
+env/
+venv/
+.vscode/
+.cursor/
+/**/pycache/
